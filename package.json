@@ -65,7 +65,7 @@
     "node-semvers": "^1.0.0",
     "node-version-install": "^1.0.5",
     "node-version-utils": "^1.0.2",
-    "semver": "5.7.2"
+    "semver": "5.7.3"
   },
   "devDependencies": {
     "@types/lodash.keys": "^4.2.9",
