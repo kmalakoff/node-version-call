@@ -12,6 +12,12 @@
 
 - Depends on semver 5.7.3, which fixes a ReDoS in range parsing (GHSA-rfgr-cjwv-66j6).
 
+## [3.2.1] - 2026-11-16
+
+### Added
+
+- A `cachePath` option sets where downloaded Node release archives are cached.
+
 ## [3.2.0] - 2026-10-09
 
 ### Fixed
